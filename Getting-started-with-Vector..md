@@ -1,6 +1,43 @@
 # LibC-STL Vector.
 The vector offered by LibC-STL is somewhat similar in terms of methods and usage to C++ STL.
 
+
+## Creating a Vector
+LibC-STL offers creation of vectors of basic data types such as ```int```, ```char```, ```float``` and ```double```. You can create vectors as follows.
+```c
+Vector *int_vector = create_Vector(5, INT);
+Vector *float_vector = create_Vector(5, FLOAT);
+Vector *char_vector = create_Vector(5, CHAR);
+Vector *double_vector = create_Vector(5, DOUBLE);
+```
+To create a vector you must call the ```create_vector()``` function read about [create_vector]("link goes here"). The first argument for the ```create_vector()``` function is the initial ```capacity``` for you vector, argument you pass denotes the number of elements you want your vector to hold upon creation. If, in future your initially set vector ```capacity``` exceeds the current ```capacity``` the vector automatically grows to accommodate more elements.
+
+## Adding elements to a vector
+You can add elements to your vector by using generic ```push_Back``` method. The syntax and usage is relatively easy. The first argument is the pointer to your vector and second argument is the element or data you want to push into the vector.
+```c
+#include <stdio.h>
+#include <Vector.h>
+int main(){
+Vector *intVector = create_Vector(0, INT);
+    for(int i = 50; i < 100; ++i)
+        push_Back(intVector, i);
+
+    for(int i = 0; i < vector_size(intVector); ++i)
+        printf("Value at %d is %d \n", i, AtVector(intVector, i, 0));
+    return 0;
+}
+```
+**Brief Explanation**
+* You can use ```vector_size()``` method to get the current size of the vector, The size of the vector is the number of elements currently present in the vector, note that size and capacity are different. We are using it as a loop control. 
+* Next we are printing the vector contents using the generic ```AtVector()``` function. Read about [AtVector]("link goes here").
+
+### Getting Vector size and capacity
+You can access the vector size and capa
+
+
+
+
+
 ## Vector Overview
 
 * [Structs and Enums](https://github.com/SharonIV0x86/LibC-STL/wiki/_new#vectorh-structs-and-enums)
