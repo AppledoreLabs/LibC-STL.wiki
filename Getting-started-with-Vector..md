@@ -43,10 +43,10 @@ You can access the vector size and capa
 * [Structs and Enums](https://github.com/SharonIV0x86/LibC-STL/wiki/_new#vectorh-structs-and-enums)
 * [Typedefs](https://github.com/SharonIV0x86/LibC-STL/wiki/_new#vectorh-typedefs)
 * [Functions](https://github.com/SharonIV0x86/LibC-STL/wiki/_new#vectorh-functions)
-* [Macros](https://github.com/SharonIV0x86/LibC-STL/wiki/_new#vectorh-macros)
+* [Macros](https://github.com/SharonIV0x86/LibC-STL/wiki/Getting-started-with-Vector./_edit#vectorh-macros)
 
 ### Vector.h
-The file contains the definitions of Vector functions, and _Generic macros. And corresponding function definitions are defined in Vector.h 
+The file contains the definitions of Vector functions, and _Generic macros. And corresponding function definitions are defined in Vector.c
 
 ### Vector.h Structs and Enums
 ```c
