@@ -18,7 +18,13 @@ Vector *float_vector = create_Vector(5, FLOAT);
 Vector *char_vector = create_Vector(5, CHAR);
 Vector *double_vector = create_Vector(5, DOUBLE);
 ```
-To create a vector you must call the ```create_vector()``` function read about [create_vector]("link goes here"). The first argument for the ```create_vector()``` function is the initial ```capacity``` for you vector, argument you pass denotes the number of elements you want your vector to hold upon creation. If, in future your initially set vector ```capacity``` exceeds the current ```capacity``` the vector automatically grows to accommodate more elements.
+To create a vector you must call the ```create_vector()``` function read about [create_vector]("link goes here"). The first argument for the ```create_vector()``` function is the initial ```capacity``` for your vector, first argument you pass denotes the number of elements you want your vector to hold upon creation and the second argument is the datatype.
+You can create vectors of following data types:
+* INT
+* FLOAT
+* CHAR
+* DOUBLE
+ If, in future your initially set vector ```capacity``` exceeds the current ```capacity``` the vector automatically grows to accommodate more elements.
 
 ## Adding elements to a vector
 You can add elements to your vector by using generic ```push_Back``` method. The syntax and usage is relatively easy. The first argument is the pointer to your vector and second argument is the element or data you want to push into the vector.
@@ -40,11 +46,19 @@ Vector *intVector = create_Vector(0, INT);
 * Next we are printing the vector contents using the generic ```AtVector()``` function. Read about [AtVector]("link goes here").
 
 ### Getting Vector size and capacity
-You can access the vector size and capa
+You can access the vector size and capacity of your vector using the ```vector_size()``` and vector_capacity()``` functions.
 
 ### Vector.h
 The file contains the definitions of Vector functions, and _Generic macros. And corresponding function definitions are defined in Vector.c
+```c
+#include <Vector.h>
+int main(){
+    Vector* vector1 = create_vector(10, INT);
+    Vector* vector2 = create_vector(10, FLOAT);
 
+    
+
+``
 ### Vector.h Structs and Enums
 ```c
 typedef enum
