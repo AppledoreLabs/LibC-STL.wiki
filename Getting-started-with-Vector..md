@@ -18,7 +18,7 @@ Vector *float_vector = create_Vector(5, FLOAT);
 Vector *char_vector = create_Vector(5, CHAR);
 Vector *double_vector = create_Vector(5, DOUBLE);
 ```
-To create a vector you must call the ```create_vector()``` function read about [create_vector]("link goes here"). The first argument for the ```create_vector()``` function is the initial ```capacity``` for your vector, first argument you pass denotes the number of elements you want your vector to hold upon creation and the second argument is the datatype.
+To create a vector you must call the ```create_vector()``` function read about [create_Vector]("link goes here"). The first argument for the ```create_Vector()``` function is the initial ```capacity``` for your vector, first argument you pass denotes the number of elements you want your vector to hold upon creation and the second argument is the datatype.
 You can create vectors of following data types:
 * INT
 * FLOAT
@@ -46,19 +46,32 @@ Vector *intVector = create_Vector(0, INT);
 * Next we are printing the vector contents using the generic ```AtVector()``` function. Read about [AtVector]("link goes here").
 
 ### Getting Vector size and capacity
-You can access the vector size and capacity of your vector using the ```vector_size()``` and vector_capacity()``` functions.
-
-### Vector.h
-The file contains the definitions of Vector functions, and _Generic macros. And corresponding function definitions are defined in Vector.c
+You can access the vector size and capacity of your vector using the ```vector_size()``` and ```vector_capacity()``` functions.
 ```c
 #include <Vector.h>
 int main(){
-    Vector* vector1 = create_vector(10, INT);
-    Vector* vector2 = create_vector(10, FLOAT);
+    Vector* vector1 = create_Vector(10, INT);
+    Vector* vector2 = create_Vector(10, FLOAT);
 
-    
+    size_t size1 = vector_size(vector1);
+    size_t size2 = vector_size(vector2);
 
-``
+    size_t cap1 = vector_size(vector1);
+    size_t cap2 = vector_size(vector2);
+
+```
+The values will be as follows. Vector size is initially 0 while the capacity is set to 10 initially to accommodate future elements and avoid reallocation and resizing.
+```
+size1 0 
+size2 0 
+cap1 10 
+cap2 10 
+```
+
+
+### Vector.h
+The file contains the definitions of Vector functions, and _Generic macros. And corresponding function definitions are defined in Vector.c
+
 ### Vector.h Structs and Enums
 ```c
 typedef enum
