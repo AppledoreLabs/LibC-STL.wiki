@@ -2,6 +2,14 @@
 The vector offered by LibC-STL is somewhat similar in terms of methods and usage to C++ STL.
 
 
+## Vector Overview
+
+* [Structs and Enums](https://github.com/SharonIV0x86/LibC-STL/wiki/Getting-started-with-Vector.#vectorh-structs-and-enums)
+* [Typedefs](https://github.com/SharonIV0x86/LibC-STL/wiki/Getting-started-with-Vector.#vectorh-typedefs)
+* [Functions](https://github.com/SharonIV0x86/LibC-STL/wiki/Getting-started-with-Vector.#vectorh-functions)
+* [Macros](https://github.com/SharonIV0x86/LibC-STL/wiki/Getting-started-with-Vector.#vectorh-macros)
+
+
 ## Creating a Vector
 LibC-STL offers creation of vectors of basic data types such as ```int```, ```char```, ```float``` and ```double```. You can create vectors as follows.
 ```c
@@ -33,17 +41,6 @@ Vector *intVector = create_Vector(0, INT);
 
 ### Getting Vector size and capacity
 You can access the vector size and capa
-
-
-
-
-
-## Vector Overview
-
-* [Structs and Enums](https://github.com/SharonIV0x86/LibC-STL/wiki/Getting-started-with-Vector.#vectorh-structs-and-enums)
-* [Typedefs](https://github.com/SharonIV0x86/LibC-STL/wiki/Getting-started-with-Vector.#vectorh-typedefs)
-* [Functions](https://github.com/SharonIV0x86/LibC-STL/wiki/Getting-started-with-Vector.#vectorh-functions)
-* [Macros](https://github.com/SharonIV0x86/LibC-STL/wiki/Getting-started-with-Vector.#vectorh-macros)
 
 ### Vector.h
 The file contains the definitions of Vector functions, and _Generic macros. And corresponding function definitions are defined in Vector.c
